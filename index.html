@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine ❤️</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ffe6eb, #ffd6e0);
+    padding: 40px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #d6336c;
+    font-size: 32px;
+}
+
+p {
+    font-size: 20px;
+    color: #444;
+}
+
+img {
+    width: 100%;
+    max-width: 260px;
+    border-radius: 20px;
+    margin-top: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+button {
+    padding: 15px 22px;
+    font-size: 18px;
+    margin: 12px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+.yes:hover {
+    transform: scale(1.1);
+}
+
+.no {
+    background-color: grey;
+    color: white;
+    position: relative;
+}
+
+/* Cute popup style */
+#loveMessage {
+    display: none;
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #ffd6e0;
+    border-radius: 15px;
+    color: #d6336c;
+    font-size: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Tiyiselani Sono ❤️</h1>
+
+<img src="tiyiselani.jpg" alt="Tiyiselani Sono">
+
+<p>Will you be my Valentine? 💌</p>
+
+<button class="yes" onclick="yesClicked()">YES ❤️</button>
+<button class="no" onmouseover="moveButton(this)">NO 😅</button>
+
+<!-- Popup message -->
+<div id="loveMessage">Yay ❤️ Your Valentine perks include more Bums Baby!</div>
+
+</div>
+
+<script>
+function yesClicked() {
+    const message = document.getElementById("loveMessage");
+    message.style.display = "block";
+}
+
+function moveButton(btn) {
+    btn.style.position = "absolute";
+    btn.style.top = Math.random() * window.innerHeight + "px";
+    btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
